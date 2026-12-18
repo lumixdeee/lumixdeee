@@ -1,4 +1,4 @@
-These files will unxz into a 33MB disk image. This can be written to the start of any disk or ssd up to 2TB.
+These files will unxz into a 9MB disk image. This can be written to the start of any disk or ssd up to 2TB.
 Use Balena etcher or Mintstick or dd for this. Then use your favourite tool to grow or add extra partitions.
 The two 8MB partitions will restore the boot booster functionality to any eee pc that came with linux.
 It does not seem to matter which one you use for which eee pc - 700, 900, and 1000 all work for all of them, it seems.
