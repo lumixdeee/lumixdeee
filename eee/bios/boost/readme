@@ -4,3 +4,7 @@ The two 8MB partitions will restore the boot booster functionality to any eee pc
 It does not seem to matter which one you use for which eee pc - 700, 900, and 1000 all work for all of them, it seems.
 
   Boot booster can shave 5 seconds off your boot time. If you are booting lightweight linux off a faster SSD a sub-30 second boot to desktop is possible.
+
+To restore these partitions to an existing system, you just need a minimum of 9MB free space on your disk and ability to add two further partitions.
+You can use gnome-disks to recreate the fat partition - as small as 1MB is fine or larger if you like. Gparted (after debian 11) can copy and paste the bios blob from one disk to another.
+No need to completely reinstall the system.
